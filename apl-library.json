@@ -1,0 +1,20 @@
+{
+  "name": "tdigest",
+  "package": "tdigest",
+  "version": "1.0.0",
+  "title": "مكتبة tdigest — مكتبة tdigest للغة APL للغة APL",
+  "description": "مكتبة tdigest للغة APL. كلمات عربية للغة APL تلف حزمة tdigest.",
+  "entry": "tdigest_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "tdigest"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "tdigest"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-tdigest"
+}
