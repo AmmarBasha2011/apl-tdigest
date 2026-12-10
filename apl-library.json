@@ -3,7 +3,7 @@
  "package": "tdigest",
  "version": "1.0.0",
  "title": "مكتبة tdigest للغة APL",
- "description": "مكتبة tdigest للغة APL. كلمات عربية للغة APL تلف حزمة tdigest.",
+ "description": "بنية T-Digest لتقدير التوزيعات بأسماء عربية: الكمّيات والدمج.",
  "entry": "tdigest_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
